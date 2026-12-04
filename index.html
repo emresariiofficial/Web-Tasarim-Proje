@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIT GIT | Giyim Mağazası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="Secim" class="secim" role="dialog" aria-modal="true" aria-labelledby="Secim_Baslik">
+        <div class="Secim_Kutusu">
+            <h2 id="Secim_Baslik">Hangi Koleksiyonu Gezmek İstersiniz?<br>
+                                 Aradıgın her şey GIT GIT' da!</h2>
+            <p class="Secim_Aciklama">Sana özel öneriler sunabilmemiz için hangi ürünlerle ilgilendiğini seçebilir misin ?</p>
+            <div class="Secimler">
+                <div class="Secim_Karti">
+                    <a href="Kadın/kadin.html" id="Kadin_Butonu" class="Secim_Kart_Link">
+                        <img src="Resimler/kadinsecim.jpg" alt="Kadın Koleksiyonu" class="Secim_Gorsel">
+                        <span class="Secim_Butonu">Kadın</span>
+                    </a>
+                </div>
+                <div class="Secim_Karti">
+                    <a href="erkek.html" id="Erkek_Butonu" class="Secim_Kart_Link">
+                        <img src="Resimler/erkeksecim.jpg" alt="Erkek Koleksiyonu" class="Secim_Gorsel">
+                        <span class="Secim_Butonu">Erkek</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+  <header class="site-header">
+   <div class="container Ust_Kisim">
+      <a href="index.html" class="Logo_Link">
+       <span class="Ana_Logo">GIT GIT</span>
+      </a>
+      <div class="Arama_Alani">
+        <label for="Arama_Cubugu">Ürün Ara</label>
+        <input type="search" id="Arama_Cubugu" placeholder="Ürün, kategori veya marka ara">
+      </div>
+      <div class="Uye_Butonlari">
+            <a href="kayit.html" class="Kayit_Gorsel_Link" aria-label="Kayıt Ol">
+            <img src="Resimler/girisyapkayitollogo.jpg" alt="Kayıt Ol" class="Kayit_Gorsel"> Giriş yap / Kayıt ol
+    </a>
+      </div>
+    </div>
+    <nav aria-label="Ana menü" class="main-nav">
+      <!-- Menü bağlantıları buraya gelecek -->
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="vitrin">
+      <!-- 1. Bölüm -->
+    </section>
+    <section id="urunler">
+      <!-- 2. Bölüm -->
+    </section>
+    <section id="iletisim">
+      <!-- 3. Bölüm -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- Alt bilgi -->
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
